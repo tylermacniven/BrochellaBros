@@ -1,0 +1,48 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <title>Brochella Bros - Journey to Nirvana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="orientationBanner" class="orientation-banner hidden">
+        <div class="banner-content">
+            <p>Portrait is the path.</p>
+            <button id="dismissBanner">Continue</button>
+        </div>
+    </div>
+    
+    <div id="gameContainer">
+        <canvas id="gameCanvas"></canvas>
+        
+        <div id="uiOverlay">
+            <div id="topZone" class="ui-zone">
+                <div id="instructionCard" class="instruction-card hidden"></div>
+                <div id="hintBar" class="hint-bar hidden"></div>
+                <div id="subtitleBar" class="subtitle-bar hidden"></div>
+                <button id="audioToggle" class="audio-toggle">🔊</button>
+            </div>
+            
+            <div id="playZone" class="ui-zone">
+                <div id="hintArrows" class="hint-arrows hidden"></div>
+            </div>
+            
+            <div id="bottomZone" class="ui-zone"></div>
+        </div>
+    </div>
+    
+    <div id="endingScreen" class="ending-screen hidden">
+        <div class="ending-content">
+            <div id="endingMessage" class="ending-message"></div>
+            <button id="playAgain" class="play-again hidden">Play Again</button>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
